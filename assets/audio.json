@@ -1,21 +1,8 @@
 {
  "sfx": {
-  "alarm": [
-   "sfx/alarm.ogg"
-  ],
-  "build": [
-   "sfx/build_00.ogg",
-   "sfx/build_01.ogg"
-  ],
   "dash": [
    "sfx/dash_00.ogg",
    "sfx/dash_01.ogg"
-  ],
-  "denied": [
-   "sfx/denied.ogg"
-  ],
-  "down": [
-   "sfx/down.ogg"
   ],
   "explosion": [
    "sfx/explosion_00.ogg",
@@ -44,10 +31,6 @@
    "sfx/hit_flesh_04.ogg",
    "sfx/hit_flesh_05.ogg"
   ],
-  "horn": [
-   "sfx/horn_00.ogg",
-   "sfx/horn_01.ogg"
-  ],
   "hurt": [
    "sfx/hurt_00.ogg",
    "sfx/hurt_01.ogg",
@@ -69,10 +52,6 @@
   "levelup": [
    "sfx/levelup.ogg"
   ],
-  "mortar": [
-   "sfx/mortar_00.ogg",
-   "sfx/mortar_01.ogg"
-  ],
   "pick": [
    "sfx/pick.ogg"
   ],
@@ -84,11 +63,6 @@
   "queen": [
    "sfx/queen.ogg"
   ],
-  "roar": [
-   "sfx/roar_00.ogg",
-   "sfx/roar_01.ogg",
-   "sfx/roar_02.ogg"
-  ],
   "rocket": [
    "sfx/rocket_00.ogg",
    "sfx/rocket_01.ogg"
@@ -97,24 +71,6 @@
    "sfx/shotgun_00.ogg",
    "sfx/shotgun_01.ogg",
    "sfx/shotgun_02.ogg"
-  ],
-  "summon": [
-   "sfx/summon_00.ogg",
-   "sfx/summon_01.ogg"
-  ],
-  "victory": [
-   "sfx/victory.ogg"
-  ],
-  "wall_break": [
-   "sfx/wall_break_00.ogg",
-   "sfx/wall_break_01.ogg",
-   "sfx/wall_break_02.ogg"
-  ],
-  "wall_hit": [
-   "sfx/wall_hit_00.ogg",
-   "sfx/wall_hit_01.ogg",
-   "sfx/wall_hit_02.ogg",
-   "sfx/wall_hit_03.ogg"
   ],
   "zap": [
    "sfx/zap_00.ogg",
@@ -125,8 +81,6 @@
  "music": {
   "battle": "music/battle.ogg",
   "boss": "music/boss.ogg",
-  "calm": "music/calm.ogg",
-  "final": "music/final.ogg",
   "menu": "music/menu.ogg"
  }
 }

@@ -1,51 +1,9 @@
 {
  "sprites": {
-  "brute_00": [
-   "n",
-   "g"
-  ],
-  "brute_01": [
-   "n",
-   "g"
-  ],
-  "brute_02": [
-   "n",
-   "g"
-  ],
-  "brute_03": [
-   "n",
-   "g"
-  ],
-  "brute_04": [
-   "n",
-   "g"
-  ],
-  "brute_05": [
-   "n",
-   "g"
-  ],
-  "brute_06": [
-   "n",
-   "g"
-  ],
-  "brute_07": [
-   "n",
-   "g"
-  ],
-  "core": [
-   "n",
-   "g"
-  ],
-  "corpse_brute": [
-   "n"
-  ],
   "corpse_crawler": [
    "n"
   ],
   "corpse_runner": [
-   "n"
-  ],
-  "corpse_spitter": [
    "n"
   ],
   "crawler_00": [
@@ -102,10 +60,6 @@
    "n",
    "g"
   ],
-  "pad": [
-   "n",
-   "g"
-  ],
   "rocket": [
    "n",
    "g"
@@ -153,62 +107,10 @@
   "smoke": [
    "n"
   ],
-  "spitter_00": [
-   "n",
-   "g"
-  ],
-  "spitter_01": [
-   "n",
-   "g"
-  ],
-  "spitter_02": [
-   "n",
-   "g"
-  ],
-  "spitter_03": [
-   "n",
-   "g"
-  ],
-  "spitter_04": [
-   "n",
-   "g"
-  ],
-  "spitter_05": [
-   "n",
-   "g"
-  ],
-  "spitter_06": [
-   "n",
-   "g"
-  ],
-  "spitter_07": [
-   "n",
-   "g"
-  ],
   "splat_00": [],
   "splat_01": [],
   "splat_02": [],
-  "splat_03": [],
-  "turret_gatling": [
-   "n",
-   "g"
-  ],
-  "turret_mortar": [
-   "n",
-   "g"
-  ],
-  "turret_rocket": [
-   "n",
-   "g"
-  ],
-  "turret_tesla": [
-   "n",
-   "g"
-  ],
-  "wall": [
-   "n",
-   "g"
-  ]
+  "splat_03": []
  },
  "floor": true,
  "vfx": true
