@@ -132,7 +132,13 @@
   "corpse_crawler": [
    "n"
   ],
+  "corpse_leviathan": [
+   "n"
+  ],
   "corpse_queen": [
+   "n"
+  ],
+  "corpse_ram": [
    "n"
   ],
   "corpse_runner": [
@@ -183,6 +189,42 @@
   "gib": [
    "n"
   ],
+  "guard_engineer_00": [
+   "n"
+  ],
+  "guard_engineer_01": [
+   "n"
+  ],
+  "guard_engineer_02": [
+   "n"
+  ],
+  "guard_engineer_03": [
+   "n"
+  ],
+  "guard_heavy_00": [
+   "n"
+  ],
+  "guard_heavy_01": [
+   "n"
+  ],
+  "guard_heavy_02": [
+   "n"
+  ],
+  "guard_heavy_03": [
+   "n"
+  ],
+  "guard_rifle_00": [
+   "n"
+  ],
+  "guard_rifle_01": [
+   "n"
+  ],
+  "guard_rifle_02": [
+   "n"
+  ],
+  "guard_rifle_03": [
+   "n"
+  ],
   "inbuttress_00": [
    "n",
    "g"
@@ -228,6 +270,38 @@
    "g"
   ],
   "leaf_02": [
+   "n",
+   "g"
+  ],
+  "leviathan_00": [
+   "n",
+   "g"
+  ],
+  "leviathan_01": [
+   "n",
+   "g"
+  ],
+  "leviathan_02": [
+   "n",
+   "g"
+  ],
+  "leviathan_03": [
+   "n",
+   "g"
+  ],
+  "leviathan_04": [
+   "n",
+   "g"
+  ],
+  "leviathan_05": [
+   "n",
+   "g"
+  ],
+  "leviathan_06": [
+   "n",
+   "g"
+  ],
+  "leviathan_07": [
    "n",
    "g"
   ],
@@ -294,6 +368,30 @@
   "queen_07": [
    "n",
    "g"
+  ],
+  "ram_00": [
+   "n"
+  ],
+  "ram_01": [
+   "n"
+  ],
+  "ram_02": [
+   "n"
+  ],
+  "ram_03": [
+   "n"
+  ],
+  "ram_04": [
+   "n"
+  ],
+  "ram_05": [
+   "n"
+  ],
+  "ram_06": [
+   "n"
+  ],
+  "ram_07": [
+   "n"
   ],
   "rampart_00": [
    "n",
@@ -422,125 +520,7 @@
    "n",
    "g"
   ],
-  "corpse_leviathan": [
-   "n"
-  ],
-  "corpse_ram": [
-   "n"
-  ],
   "gate": [
-   "n",
-   "g"
-  ],
-  "guard_engineer_00": [
-   "n",
-   "g"
-  ],
-  "guard_engineer_01": [
-   "n",
-   "g"
-  ],
-  "guard_engineer_02": [
-   "n",
-   "g"
-  ],
-  "guard_engineer_03": [
-   "n",
-   "g"
-  ],
-  "guard_heavy_00": [
-   "n",
-   "g"
-  ],
-  "guard_heavy_01": [
-   "n",
-   "g"
-  ],
-  "guard_heavy_02": [
-   "n",
-   "g"
-  ],
-  "guard_heavy_03": [
-   "n",
-   "g"
-  ],
-  "guard_rifle_00": [
-   "n",
-   "g"
-  ],
-  "guard_rifle_01": [
-   "n",
-   "g"
-  ],
-  "guard_rifle_02": [
-   "n",
-   "g"
-  ],
-  "guard_rifle_03": [
-   "n",
-   "g"
-  ],
-  "leviathan_00": [
-   "n",
-   "g"
-  ],
-  "leviathan_01": [
-   "n",
-   "g"
-  ],
-  "leviathan_02": [
-   "n",
-   "g"
-  ],
-  "leviathan_03": [
-   "n",
-   "g"
-  ],
-  "leviathan_04": [
-   "n",
-   "g"
-  ],
-  "leviathan_05": [
-   "n",
-   "g"
-  ],
-  "leviathan_06": [
-   "n",
-   "g"
-  ],
-  "leviathan_07": [
-   "n",
-   "g"
-  ],
-  "ram_00": [
-   "n",
-   "g"
-  ],
-  "ram_01": [
-   "n",
-   "g"
-  ],
-  "ram_02": [
-   "n",
-   "g"
-  ],
-  "ram_03": [
-   "n",
-   "g"
-  ],
-  "ram_04": [
-   "n",
-   "g"
-  ],
-  "ram_05": [
-   "n",
-   "g"
-  ],
-  "ram_06": [
-   "n",
-   "g"
-  ],
-  "ram_07": [
    "n",
    "g"
   ],
@@ -549,37 +529,7 @@
   ]
  },
  "baked": [
-  "corpse_leviathan",
-  "corpse_ram",
   "gate",
-  "guard_engineer_00",
-  "guard_engineer_01",
-  "guard_engineer_02",
-  "guard_engineer_03",
-  "guard_heavy_00",
-  "guard_heavy_01",
-  "guard_heavy_02",
-  "guard_heavy_03",
-  "guard_rifle_00",
-  "guard_rifle_01",
-  "guard_rifle_02",
-  "guard_rifle_03",
-  "leviathan_00",
-  "leviathan_01",
-  "leviathan_02",
-  "leviathan_03",
-  "leviathan_04",
-  "leviathan_05",
-  "leviathan_06",
-  "leviathan_07",
-  "ram_00",
-  "ram_01",
-  "ram_02",
-  "ram_03",
-  "ram_04",
-  "ram_05",
-  "ram_06",
-  "ram_07",
   "wall"
  ],
  "floor": true,
