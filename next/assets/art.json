@@ -1,0 +1,522 @@
+{
+ "sprites": {
+  "brute_00": [
+   "n",
+   "g"
+  ],
+  "brute_01": [
+   "n",
+   "g"
+  ],
+  "brute_02": [
+   "n",
+   "g"
+  ],
+  "brute_03": [
+   "n",
+   "g"
+  ],
+  "brute_04": [
+   "n",
+   "g"
+  ],
+  "brute_05": [
+   "n",
+   "g"
+  ],
+  "brute_06": [
+   "n",
+   "g"
+  ],
+  "brute_07": [
+   "n",
+   "g"
+  ],
+  "core": [
+   "n",
+   "g"
+  ],
+  "corpse_brute": [
+   "n"
+  ],
+  "corpse_crawler": [
+   "n"
+  ],
+  "corpse_runner": [
+   "n"
+  ],
+  "corpse_spitter": [
+   "n"
+  ],
+  "crawler_00": [
+   "n",
+   "g"
+  ],
+  "crawler_01": [
+   "n",
+   "g"
+  ],
+  "crawler_02": [
+   "n",
+   "g"
+  ],
+  "crawler_03": [
+   "n",
+   "g"
+  ],
+  "crawler_04": [
+   "n",
+   "g"
+  ],
+  "crawler_05": [
+   "n",
+   "g"
+  ],
+  "crawler_06": [
+   "n",
+   "g"
+  ],
+  "crawler_07": [
+   "n",
+   "g"
+  ],
+  "drop": [
+   "n"
+  ],
+  "gem": [
+   "n",
+   "g"
+  ],
+  "gib": [
+   "n"
+  ],
+  "magnet": [
+   "n",
+   "g"
+  ],
+  "medkit": [
+   "n",
+   "g"
+  ],
+  "nuke": [
+   "n",
+   "g"
+  ],
+  "pad": [
+   "n",
+   "g"
+  ],
+  "rocket": [
+   "n",
+   "g"
+  ],
+  "runner_00": [
+   "n",
+   "g"
+  ],
+  "runner_01": [
+   "n",
+   "g"
+  ],
+  "runner_02": [
+   "n",
+   "g"
+  ],
+  "runner_03": [
+   "n",
+   "g"
+  ],
+  "runner_04": [
+   "n",
+   "g"
+  ],
+  "runner_05": [
+   "n",
+   "g"
+  ],
+  "runner_06": [
+   "n",
+   "g"
+  ],
+  "runner_07": [
+   "n",
+   "g"
+  ],
+  "saw": [
+   "n",
+   "g"
+  ],
+  "scorch": [],
+  "shell": [
+   "n"
+  ],
+  "smoke": [
+   "n"
+  ],
+  "spitter_00": [
+   "n",
+   "g"
+  ],
+  "spitter_01": [
+   "n",
+   "g"
+  ],
+  "spitter_02": [
+   "n",
+   "g"
+  ],
+  "spitter_03": [
+   "n",
+   "g"
+  ],
+  "spitter_04": [
+   "n",
+   "g"
+  ],
+  "spitter_05": [
+   "n",
+   "g"
+  ],
+  "spitter_06": [
+   "n",
+   "g"
+  ],
+  "spitter_07": [
+   "n",
+   "g"
+  ],
+  "splat_00": [],
+  "splat_01": [],
+  "splat_02": [],
+  "splat_03": [],
+  "turret_gatling": [
+   "n",
+   "g"
+  ],
+  "turret_mortar": [
+   "n",
+   "g"
+  ],
+  "turret_rocket": [
+   "n",
+   "g"
+  ],
+  "turret_tesla": [
+   "n",
+   "g"
+  ],
+  "wall": [
+   "n",
+   "g"
+  ],
+  "bomber_00": [
+   "n",
+   "g"
+  ],
+  "bomber_01": [
+   "n",
+   "g"
+  ],
+  "bomber_02": [
+   "n",
+   "g"
+  ],
+  "bomber_03": [
+   "n",
+   "g"
+  ],
+  "bomber_04": [
+   "n",
+   "g"
+  ],
+  "bomber_05": [
+   "n",
+   "g"
+  ],
+  "bomber_06": [
+   "n",
+   "g"
+  ],
+  "bomber_07": [
+   "n",
+   "g"
+  ],
+  "carrier_00": [
+   "n",
+   "g"
+  ],
+  "carrier_01": [
+   "n",
+   "g"
+  ],
+  "carrier_02": [
+   "n",
+   "g"
+  ],
+  "carrier_03": [
+   "n",
+   "g"
+  ],
+  "carrier_04": [
+   "n",
+   "g"
+  ],
+  "carrier_05": [
+   "n",
+   "g"
+  ],
+  "carrier_06": [
+   "n",
+   "g"
+  ],
+  "carrier_07": [
+   "n",
+   "g"
+  ],
+  "corpse_bomber": [
+   "n"
+  ],
+  "corpse_carrier": [
+   "n"
+  ],
+  "corpse_leviathan": [
+   "n"
+  ],
+  "corpse_queen": [
+   "n"
+  ],
+  "corpse_ram": [
+   "n"
+  ],
+  "gate": [
+   "n",
+   "g"
+  ],
+  "guard_engineer_00": [
+   "n",
+   "g"
+  ],
+  "guard_engineer_01": [
+   "n",
+   "g"
+  ],
+  "guard_engineer_02": [
+   "n",
+   "g"
+  ],
+  "guard_engineer_03": [
+   "n",
+   "g"
+  ],
+  "guard_heavy_00": [
+   "n",
+   "g"
+  ],
+  "guard_heavy_01": [
+   "n",
+   "g"
+  ],
+  "guard_heavy_02": [
+   "n",
+   "g"
+  ],
+  "guard_heavy_03": [
+   "n",
+   "g"
+  ],
+  "guard_rifle_00": [
+   "n",
+   "g"
+  ],
+  "guard_rifle_01": [
+   "n",
+   "g"
+  ],
+  "guard_rifle_02": [
+   "n",
+   "g"
+  ],
+  "guard_rifle_03": [
+   "n",
+   "g"
+  ],
+  "leviathan_00": [
+   "n",
+   "g"
+  ],
+  "leviathan_01": [
+   "n",
+   "g"
+  ],
+  "leviathan_02": [
+   "n",
+   "g"
+  ],
+  "leviathan_03": [
+   "n",
+   "g"
+  ],
+  "leviathan_04": [
+   "n",
+   "g"
+  ],
+  "leviathan_05": [
+   "n",
+   "g"
+  ],
+  "leviathan_06": [
+   "n",
+   "g"
+  ],
+  "leviathan_07": [
+   "n",
+   "g"
+  ],
+  "marine_00": [
+   "n",
+   "g"
+  ],
+  "marine_01": [
+   "n",
+   "g"
+  ],
+  "marine_02": [
+   "n",
+   "g"
+  ],
+  "marine_03": [
+   "n",
+   "g"
+  ],
+  "queen_00": [
+   "n",
+   "g"
+  ],
+  "queen_01": [
+   "n",
+   "g"
+  ],
+  "queen_02": [
+   "n",
+   "g"
+  ],
+  "queen_03": [
+   "n",
+   "g"
+  ],
+  "queen_04": [
+   "n",
+   "g"
+  ],
+  "queen_05": [
+   "n",
+   "g"
+  ],
+  "queen_06": [
+   "n",
+   "g"
+  ],
+  "queen_07": [
+   "n",
+   "g"
+  ],
+  "ram_00": [
+   "n",
+   "g"
+  ],
+  "ram_01": [
+   "n",
+   "g"
+  ],
+  "ram_02": [
+   "n",
+   "g"
+  ],
+  "ram_03": [
+   "n",
+   "g"
+  ],
+  "ram_04": [
+   "n",
+   "g"
+  ],
+  "ram_05": [
+   "n",
+   "g"
+  ],
+  "ram_06": [
+   "n",
+   "g"
+  ],
+  "ram_07": [
+   "n",
+   "g"
+  ]
+ },
+ "baked": [
+  "bomber_00",
+  "bomber_01",
+  "bomber_02",
+  "bomber_03",
+  "bomber_04",
+  "bomber_05",
+  "bomber_06",
+  "bomber_07",
+  "carrier_00",
+  "carrier_01",
+  "carrier_02",
+  "carrier_03",
+  "carrier_04",
+  "carrier_05",
+  "carrier_06",
+  "carrier_07",
+  "corpse_bomber",
+  "corpse_carrier",
+  "corpse_leviathan",
+  "corpse_queen",
+  "corpse_ram",
+  "gate",
+  "guard_engineer_00",
+  "guard_engineer_01",
+  "guard_engineer_02",
+  "guard_engineer_03",
+  "guard_heavy_00",
+  "guard_heavy_01",
+  "guard_heavy_02",
+  "guard_heavy_03",
+  "guard_rifle_00",
+  "guard_rifle_01",
+  "guard_rifle_02",
+  "guard_rifle_03",
+  "leviathan_00",
+  "leviathan_01",
+  "leviathan_02",
+  "leviathan_03",
+  "leviathan_04",
+  "leviathan_05",
+  "leviathan_06",
+  "leviathan_07",
+  "marine_00",
+  "marine_01",
+  "marine_02",
+  "marine_03",
+  "queen_00",
+  "queen_01",
+  "queen_02",
+  "queen_03",
+  "queen_04",
+  "queen_05",
+  "queen_06",
+  "queen_07",
+  "ram_00",
+  "ram_01",
+  "ram_02",
+  "ram_03",
+  "ram_04",
+  "ram_05",
+  "ram_06",
+  "ram_07"
+ ],
+ "floor": true,
+ "vfx": true
+}
