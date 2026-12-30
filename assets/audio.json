@@ -78,5 +78,9 @@
    "sfx/zap_02.ogg"
   ]
  },
- "music": {}
+ "music": {
+  "battle": "music/battle.ogg",
+  "boss": "music/boss.ogg",
+  "menu": "music/menu.ogg"
+ }
 }

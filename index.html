@@ -337,7 +337,7 @@ function makeRenderer(canvas){
 // Any sound without a file is synthesised, so the game is never silent.
 const Sound=(()=>{
   let ac,sfx,mus,tone,noise,muted=false,manifest=null,want=null,quiet=false,live=0;
-  const vol={sfx:.7,music:.7},bank={},songs={},last={},prev={};let song=null;
+  const vol={sfx:.7,music:.7},bank={},songs={},files={},last={},prev={};let song=null;
   // gap: shortest time between two starts, s. gain: level of a recorded file. jitter: pitch spread.
   const KIND={gun:{gap:.055,gain:.42,jitter:.05},shotgun:{gap:.2,gain:.75,jitter:.05},explosion:{gap:.14,gain:.5,jitter:.12},
     kill:{gap:.05,gain:.36,jitter:.14},kill_heavy:{gap:.15,gain:.85,jitter:.08},hit_flesh:{gap:.04,gain:.32,jitter:.14},hit_armor:{gap:.06,gain:.38,jitter:.12},
@@ -372,11 +372,16 @@ const Sound=(()=>{
     try{const q=await fetch('assets/audio.json');if(!q.ok)return;manifest=await q.json()}catch{return} // opened from disk, or no files yet
     const get=async u=>ac.decodeAudioData(await(await fetch('assets/'+u)).arrayBuffer());
     for(const[n,l]of Object.entries(manifest.sfx||{}))if(KIND[n])for(const u of l)get(u).then(b=>(bank[n]??=[]).push(b),e=>console.warn('sound',u,e));
-    for(const[n,u]of Object.entries(manifest.music||{}))get(u).then(b=>{songs[n]=b;swap()},e=>console.warn('music',u,e))};
-  const swap=()=>{ // crossfade to the wanted track, once it has loaded
-    if(!ac||!want||song?.name===want||!songs[want])return;const t=now();
-    if(song){const o=song;o.g.gain.cancelScheduledValues(t);o.g.gain.setTargetAtTime(0,t,.5);o.s.stop(t+3)}
-    const s=ac.createBufferSource(),g=ac.createGain();s.buffer=songs[want];s.loop=true;g.gain.setValueAtTime(0,t);g.gain.setTargetAtTime(1,t,.5);s.connect(g).connect(tone);s.start();song={name:want,s,g}};
+    // Tracks arrive as bytes at once, but each is decoded only when it is first wanted: decoded music is large.
+    for(const[n,u]of Object.entries(manifest.music||{}))files[n]=fetch('assets/'+u).then(q=>q.arrayBuffer());swap()};
+  const BAR=240/140; // battle and boss share 140 BPM
+  const swap=()=>{ // crossfade to the wanted track, once it is ready
+    if(!ac||!want||song?.name===want)return;const name=want,t=now();
+    if(!songs[name]){const f=files[name];if(f){delete files[name];f.then(b=>ac.decodeAudioData(b)).then(b=>{songs[name]=b;swap()},e=>console.warn('music',name,e))}return}
+    // Between two fight tracks the new one enters on the same beat of the bar.
+    const beat=song&&song.name!=='menu'&&name!=='menu'?(t-song.t)%BAR:0;
+    if(song){const o=song;o.g.gain.cancelScheduledValues(t);o.g.gain.setTargetAtTime(0,t,.35);o.s.stop(t+3)}
+    const s=ac.createBufferSource(),g=ac.createGain();s.buffer=songs[name];s.loop=true;g.gain.setValueAtTime(0,t);g.gain.setTargetAtTime(1,t,.35);s.connect(g).connect(tone);s.start(t,beat);song={name,s,g,t:t-beat}};
   const levels=()=>{if(!ac)return;const t=now();sfx.gain.setTargetAtTime(muted?0:vol.sfx**2,t,.02);mus.gain.setTargetAtTime(muted?0:vol.music**2*.8,t,.05)};
   return{play,get muted(){return muted},setMute(v){muted=v;levels()},volume(k,v){vol[k]=v;levels()},
     start(){if(ac){if(ac.state!=='running')ac.resume();return}
@@ -385,7 +390,9 @@ const Sound=(()=>{
       sfx=ac.createGain();mus=ac.createGain();tone=ac.createBiquadFilter();tone.type='lowpass';tone.frequency.value=20000;sfx.gain.value=mus.gain.value=0;sfx.connect(c);tone.connect(mus).connect(c);
       noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;levels();load()},
     // Track for the moment; `hush` muffles it behind a menu.
-    music(name,hush){want=name;swap();if(ac&&hush!==quiet){quiet=hush;tone.frequency.setTargetAtTime(hush?700:20000,now(),.12)}},
+    music(name,hush){
+      if(song?.name==='boss'&&name==='battle'&&now()-song.t<14)name='boss'; // a quick kill still gets its theme
+      want=name;swap();if(ac&&hush!==quiet){quiet=hush;tone.frequency.setTargetAtTime(hush?700:20000,now(),.12)}},
     // Turns one frame's event counters into sounds.
     frame(S,halfWidth){if(!ac)return;const pan=S[61]/halfWidth*.8,many=(n,c)=>Math.min(1,.65+n/c*.35);
       if(S[28])play('gun');if(S[29])play('shotgun');if(S[30])play('explosion',r(-.3,.3),many(S[30],6));if(S[60])play('kill_heavy',pan);
