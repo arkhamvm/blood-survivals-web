@@ -225,6 +225,14 @@
   "guard_rifle_03": [
    "n"
   ],
+  "gun_shaft": [
+   "n",
+   "g"
+  ],
+  "gun_top": [
+   "n",
+   "g"
+  ],
   "inbuttress_00": [
    "n",
    "g"
@@ -504,6 +512,14 @@
   "splat_01": [],
   "splat_02": [],
   "splat_03": [],
+  "tier_00": [
+   "n",
+   "g"
+  ],
+  "tier_01": [
+   "n",
+   "g"
+  ],
   "turret_gatling": [
    "n",
    "g"
