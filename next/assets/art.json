@@ -1,5 +1,37 @@
 {
  "sprites": {
+  "bomber_00": [
+   "n",
+   "g"
+  ],
+  "bomber_01": [
+   "n",
+   "g"
+  ],
+  "bomber_02": [
+   "n",
+   "g"
+  ],
+  "bomber_03": [
+   "n",
+   "g"
+  ],
+  "bomber_04": [
+   "n",
+   "g"
+  ],
+  "bomber_05": [
+   "n",
+   "g"
+  ],
+  "bomber_06": [
+   "n",
+   "g"
+  ],
+  "bomber_07": [
+   "n",
+   "g"
+  ],
   "brute_00": [
    "n",
    "g"
@@ -36,10 +68,16 @@
    "n",
    "g"
   ],
+  "corpse_bomber": [
+   "n"
+  ],
   "corpse_brute": [
    "n"
   ],
   "corpse_crawler": [
+   "n"
+  ],
+  "corpse_queen": [
    "n"
   ],
   "corpse_runner": [
@@ -94,6 +132,18 @@
    "n",
    "g"
   ],
+  "marine_00": [
+   "n"
+  ],
+  "marine_01": [
+   "n"
+  ],
+  "marine_02": [
+   "n"
+  ],
+  "marine_03": [
+   "n"
+  ],
   "medkit": [
    "n",
    "g"
@@ -103,6 +153,38 @@
    "g"
   ],
   "pad": [
+   "n",
+   "g"
+  ],
+  "queen_00": [
+   "n",
+   "g"
+  ],
+  "queen_01": [
+   "n",
+   "g"
+  ],
+  "queen_02": [
+   "n",
+   "g"
+  ],
+  "queen_03": [
+   "n",
+   "g"
+  ],
+  "queen_04": [
+   "n",
+   "g"
+  ],
+  "queen_05": [
+   "n",
+   "g"
+  ],
+  "queen_06": [
+   "n",
+   "g"
+  ],
+  "queen_07": [
    "n",
    "g"
   ],
@@ -209,38 +291,6 @@
    "n",
    "g"
   ],
-  "bomber_00": [
-   "n",
-   "g"
-  ],
-  "bomber_01": [
-   "n",
-   "g"
-  ],
-  "bomber_02": [
-   "n",
-   "g"
-  ],
-  "bomber_03": [
-   "n",
-   "g"
-  ],
-  "bomber_04": [
-   "n",
-   "g"
-  ],
-  "bomber_05": [
-   "n",
-   "g"
-  ],
-  "bomber_06": [
-   "n",
-   "g"
-  ],
-  "bomber_07": [
-   "n",
-   "g"
-  ],
   "carrier_00": [
    "n",
    "g"
@@ -273,16 +323,10 @@
    "n",
    "g"
   ],
-  "corpse_bomber": [
-   "n"
-  ],
   "corpse_carrier": [
    "n"
   ],
   "corpse_leviathan": [
-   "n"
-  ],
-  "corpse_queen": [
    "n"
   ],
   "corpse_ram": [
@@ -372,54 +416,6 @@
    "n",
    "g"
   ],
-  "marine_00": [
-   "n",
-   "g"
-  ],
-  "marine_01": [
-   "n",
-   "g"
-  ],
-  "marine_02": [
-   "n",
-   "g"
-  ],
-  "marine_03": [
-   "n",
-   "g"
-  ],
-  "queen_00": [
-   "n",
-   "g"
-  ],
-  "queen_01": [
-   "n",
-   "g"
-  ],
-  "queen_02": [
-   "n",
-   "g"
-  ],
-  "queen_03": [
-   "n",
-   "g"
-  ],
-  "queen_04": [
-   "n",
-   "g"
-  ],
-  "queen_05": [
-   "n",
-   "g"
-  ],
-  "queen_06": [
-   "n",
-   "g"
-  ],
-  "queen_07": [
-   "n",
-   "g"
-  ],
   "ram_00": [
    "n",
    "g"
@@ -454,14 +450,6 @@
   ]
  },
  "baked": [
-  "bomber_00",
-  "bomber_01",
-  "bomber_02",
-  "bomber_03",
-  "bomber_04",
-  "bomber_05",
-  "bomber_06",
-  "bomber_07",
   "carrier_00",
   "carrier_01",
   "carrier_02",
@@ -470,10 +458,8 @@
   "carrier_05",
   "carrier_06",
   "carrier_07",
-  "corpse_bomber",
   "corpse_carrier",
   "corpse_leviathan",
-  "corpse_queen",
   "corpse_ram",
   "gate",
   "guard_engineer_00",
@@ -496,18 +482,6 @@
   "leviathan_05",
   "leviathan_06",
   "leviathan_07",
-  "marine_00",
-  "marine_01",
-  "marine_02",
-  "marine_03",
-  "queen_00",
-  "queen_01",
-  "queen_02",
-  "queen_03",
-  "queen_04",
-  "queen_05",
-  "queen_06",
-  "queen_07",
   "ram_00",
   "ram_01",
   "ram_02",
