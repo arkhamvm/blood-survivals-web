@@ -339,9 +339,9 @@ const Sound=(()=>{
   let ac,sfx,mus,tone,noise,muted=false,manifest=null,want=null,quiet=false,live=0;
   const vol={sfx:.7,music:.7},bank={},songs={},last={},prev={};let song=null;
   // gap: shortest time between two starts, s. gain: level of a recorded file. jitter: pitch spread.
-  const KIND={gun:{gap:.055,gain:.42,jitter:.05},shotgun:{gap:.2,gain:.75,jitter:.05},explosion:{gap:.07,gain:.8,jitter:.12},
-    kill:{gap:.05,gain:.5,jitter:.14},kill_heavy:{gap:.15,gain:.85,jitter:.08},hit_flesh:{gap:.04,gain:.4,jitter:.14},hit_armor:{gap:.05,gain:.42,jitter:.12},
-    zap:{gap:.1,gain:.5,jitter:.08},rocket:{gap:.2,gain:.5,jitter:.08},pickup:{gap:.045,gain:.28,jitter:.1},hurt:{gap:.15,gain:.8,jitter:.05},
+  const KIND={gun:{gap:.055,gain:.42,jitter:.05},shotgun:{gap:.2,gain:.75,jitter:.05},explosion:{gap:.14,gain:.5,jitter:.12},
+    kill:{gap:.05,gain:.36,jitter:.14},kill_heavy:{gap:.15,gain:.85,jitter:.08},hit_flesh:{gap:.04,gain:.32,jitter:.14},hit_armor:{gap:.06,gain:.38,jitter:.12},
+    zap:{gap:.1,gain:.5,jitter:.08},rocket:{gap:.2,gain:.5,jitter:.08},pickup:{gap:.05,gain:.2,jitter:.1},hurt:{gap:.15,gain:.8,jitter:.05},
     dash:{gap:.2,gain:.5,jitter:.05},levelup:{gap:.3,gain:.7,jitter:0},queen:{gap:1,gain:.9,jitter:0},pick:{gap:.05,gain:.5,jitter:0}};
   const now=()=>ac.currentTime;
   const ns=(o,v,d,f0,f1,type='lowpass',q=1,at=0)=>{const t=now()+at,s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=noise;f.type=type;f.Q.value=q;f.frequency.setValueAtTime(f0,t);f.frequency.exponentialRampToValueAtTime(f1,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0008,t+d);s.connect(f).connect(g).connect(o);s.start(t,Math.random()*.5,d)};
