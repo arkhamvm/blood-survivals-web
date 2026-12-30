@@ -64,6 +64,58 @@
    "n",
    "g"
   ],
+  "bulwark_00": [
+   "n",
+   "g"
+  ],
+  "bulwark_01": [
+   "n",
+   "g"
+  ],
+  "buttress_00": [
+   "n",
+   "g"
+  ],
+  "buttress_01": [
+   "n",
+   "g"
+  ],
+  "buttress_02": [
+   "n",
+   "g"
+  ],
+  "carrier_00": [
+   "n",
+   "g"
+  ],
+  "carrier_01": [
+   "n",
+   "g"
+  ],
+  "carrier_02": [
+   "n",
+   "g"
+  ],
+  "carrier_03": [
+   "n",
+   "g"
+  ],
+  "carrier_04": [
+   "n",
+   "g"
+  ],
+  "carrier_05": [
+   "n",
+   "g"
+  ],
+  "carrier_06": [
+   "n",
+   "g"
+  ],
+  "carrier_07": [
+   "n",
+   "g"
+  ],
   "core": [
    "n",
    "g"
@@ -72,6 +124,9 @@
    "n"
   ],
   "corpse_brute": [
+   "n"
+  ],
+  "corpse_carrier": [
    "n"
   ],
   "corpse_crawler": [
@@ -128,6 +183,54 @@
   "gib": [
    "n"
   ],
+  "inbuttress_00": [
+   "n",
+   "g"
+  ],
+  "inbuttress_01": [
+   "n",
+   "g"
+  ],
+  "inbuttress_02": [
+   "n",
+   "g"
+  ],
+  "inner_00": [
+   "n",
+   "g"
+  ],
+  "inner_01": [
+   "n",
+   "g"
+  ],
+  "inner_02": [
+   "n",
+   "g"
+  ],
+  "inner_03": [
+   "n",
+   "g"
+  ],
+  "inner_04": [
+   "n",
+   "g"
+  ],
+  "inner_05": [
+   "n",
+   "g"
+  ],
+  "leaf_00": [
+   "n",
+   "g"
+  ],
+  "leaf_01": [
+   "n",
+   "g"
+  ],
+  "leaf_02": [
+   "n",
+   "g"
+  ],
   "magnet": [
    "n",
    "g"
@@ -153,6 +256,10 @@
    "g"
   ],
   "pad": [
+   "n",
+   "g"
+  ],
+  "portal": [
    "n",
    "g"
   ],
@@ -188,7 +295,35 @@
    "n",
    "g"
   ],
+  "rampart_00": [
+   "n",
+   "g"
+  ],
+  "rampart_01": [
+   "n",
+   "g"
+  ],
+  "rampart_02": [
+   "n",
+   "g"
+  ],
+  "rampart_03": [
+   "n",
+   "g"
+  ],
+  "rampart_04": [
+   "n",
+   "g"
+  ],
+  "rampart_05": [
+   "n",
+   "g"
+  ],
   "rocket": [
+   "n",
+   "g"
+  ],
+  "rubble": [
    "n",
    "g"
   ],
@@ -287,62 +422,6 @@
    "n",
    "g"
   ],
-  "wall": [
-   "n",
-   "g"
-  ],
-  "bulwark_00": [
-   "n"
-  ],
-  "bulwark_01": [
-   "n"
-  ],
-  "buttress_00": [
-   "n",
-   "g"
-  ],
-  "buttress_01": [
-   "n",
-   "g"
-  ],
-  "buttress_02": [
-   "n"
-  ],
-  "carrier_00": [
-   "n",
-   "g"
-  ],
-  "carrier_01": [
-   "n",
-   "g"
-  ],
-  "carrier_02": [
-   "n",
-   "g"
-  ],
-  "carrier_03": [
-   "n",
-   "g"
-  ],
-  "carrier_04": [
-   "n",
-   "g"
-  ],
-  "carrier_05": [
-   "n",
-   "g"
-  ],
-  "carrier_06": [
-   "n",
-   "g"
-  ],
-  "carrier_07": [
-   "n",
-   "g"
-  ],
-  "corpse_carrier": [
-   "n"
-  ],
   "corpse_leviathan": [
    "n"
   ],
@@ -401,50 +480,6 @@
    "n",
    "g"
   ],
-  "inbuttress_00": [
-   "n",
-   "g"
-  ],
-  "inbuttress_01": [
-   "n",
-   "g"
-  ],
-  "inbuttress_02": [
-   "n"
-  ],
-  "inner_00": [
-   "n",
-   "g"
-  ],
-  "inner_01": [
-   "n",
-   "g"
-  ],
-  "inner_02": [
-   "n"
-  ],
-  "inner_03": [
-   "n",
-   "g"
-  ],
-  "inner_04": [
-   "n",
-   "g"
-  ],
-  "inner_05": [
-   "n"
-  ],
-  "leaf_00": [
-   "n",
-   "g"
-  ],
-  "leaf_01": [
-   "n",
-   "g"
-  ],
-  "leaf_02": [
-   "n"
-  ],
   "leviathan_00": [
    "n",
    "g"
@@ -474,22 +509,6 @@
    "g"
   ],
   "leviathan_07": [
-   "n",
-   "g"
-  ],
-  "portal_00": [
-   "n",
-   "g"
-  ],
-  "portal_01": [
-   "n",
-   "g"
-  ],
-  "portal_02": [
-   "n",
-   "g"
-  ],
-  "portal_03": [
    "n",
    "g"
   ],
@@ -525,47 +544,11 @@
    "n",
    "g"
   ],
-  "rampart_00": [
-   "n",
-   "g"
-  ],
-  "rampart_01": [
-   "n",
-   "g"
-  ],
-  "rampart_02": [
-   "n"
-  ],
-  "rampart_03": [
-   "n",
-   "g"
-  ],
-  "rampart_04": [
-   "n",
-   "g"
-  ],
-  "rampart_05": [
-   "n"
-  ],
-  "rubble": [
+  "wall": [
    "n"
   ]
  },
  "baked": [
-  "bulwark_00",
-  "bulwark_01",
-  "buttress_00",
-  "buttress_01",
-  "buttress_02",
-  "carrier_00",
-  "carrier_01",
-  "carrier_02",
-  "carrier_03",
-  "carrier_04",
-  "carrier_05",
-  "carrier_06",
-  "carrier_07",
-  "corpse_carrier",
   "corpse_leviathan",
   "corpse_ram",
   "gate",
@@ -581,18 +564,6 @@
   "guard_rifle_01",
   "guard_rifle_02",
   "guard_rifle_03",
-  "inbuttress_00",
-  "inbuttress_01",
-  "inbuttress_02",
-  "inner_00",
-  "inner_01",
-  "inner_02",
-  "inner_03",
-  "inner_04",
-  "inner_05",
-  "leaf_00",
-  "leaf_01",
-  "leaf_02",
   "leviathan_00",
   "leviathan_01",
   "leviathan_02",
@@ -601,10 +572,6 @@
   "leviathan_05",
   "leviathan_06",
   "leviathan_07",
-  "portal_00",
-  "portal_01",
-  "portal_02",
-  "portal_03",
   "ram_00",
   "ram_01",
   "ram_02",
@@ -613,13 +580,7 @@
   "ram_05",
   "ram_06",
   "ram_07",
-  "rampart_00",
-  "rampart_01",
-  "rampart_02",
-  "rampart_03",
-  "rampart_04",
-  "rampart_05",
-  "rubble"
+  "wall"
  ],
  "floor": true,
  "vfx": true
