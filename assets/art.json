@@ -1,0 +1,117 @@
+{
+ "sprites": {
+  "corpse_crawler": [
+   "n"
+  ],
+  "corpse_runner": [
+   "n"
+  ],
+  "crawler_00": [
+   "n",
+   "g"
+  ],
+  "crawler_01": [
+   "n",
+   "g"
+  ],
+  "crawler_02": [
+   "n",
+   "g"
+  ],
+  "crawler_03": [
+   "n",
+   "g"
+  ],
+  "crawler_04": [
+   "n",
+   "g"
+  ],
+  "crawler_05": [
+   "n",
+   "g"
+  ],
+  "crawler_06": [
+   "n",
+   "g"
+  ],
+  "crawler_07": [
+   "n",
+   "g"
+  ],
+  "drop": [
+   "n"
+  ],
+  "gem": [
+   "n",
+   "g"
+  ],
+  "gib": [
+   "n"
+  ],
+  "magnet": [
+   "n",
+   "g"
+  ],
+  "medkit": [
+   "n",
+   "g"
+  ],
+  "nuke": [
+   "n",
+   "g"
+  ],
+  "rocket": [
+   "n",
+   "g"
+  ],
+  "runner_00": [
+   "n",
+   "g"
+  ],
+  "runner_01": [
+   "n",
+   "g"
+  ],
+  "runner_02": [
+   "n",
+   "g"
+  ],
+  "runner_03": [
+   "n",
+   "g"
+  ],
+  "runner_04": [
+   "n",
+   "g"
+  ],
+  "runner_05": [
+   "n",
+   "g"
+  ],
+  "runner_06": [
+   "n",
+   "g"
+  ],
+  "runner_07": [
+   "n",
+   "g"
+  ],
+  "saw": [
+   "n",
+   "g"
+  ],
+  "scorch": [],
+  "shell": [
+   "n"
+  ],
+  "smoke": [
+   "n"
+  ],
+  "splat_00": [],
+  "splat_01": [],
+  "splat_02": [],
+  "splat_03": []
+ },
+ "floor": true,
+ "vfx": true
+}
